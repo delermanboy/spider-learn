@@ -1,4 +1,4 @@
-[![SpiderLab · 课程学习 · 代码实验室 · 模拟练习](showcase/cover.svg)](https://delermanboy.github.io/spider-learn/spider-learn.html)
+[![SpiderLab · 课程学习 · 代码实验室 · 模拟练习](showcase/cover.jpg)](https://delermanboy.github.io/spider-learn/spider-learn.html)
 
 # SpiderLab
 
@@ -6,9 +6,9 @@
 
 **[↗ 在线体验](https://delermanboy.github.io/spider-learn/spider-learn.html)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 从页面结构读起
 
-先读「HTML 结构与 CSS 选择器」，再打开「代码实验室」对照示例和输出。这里使用教学模拟来展示结果。
+从课内示例认识 HTML 元素和 CSS 选择器，再到代码实验室观察输入与示例输出的关系。练习结果由浏览器内的模拟逻辑生成，页面没有通用 Python 执行环境。
 
 ## 界面预览
 
